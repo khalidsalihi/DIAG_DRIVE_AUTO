@@ -1,0 +1,254 @@
+
+/* Styles pour le tableau des clients */
+.client-table-container {
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.table-header {
+    padding: 15px 20px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.table-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: var(--transition);
+    border: none;
+}
+
+.btn i {
+    font-size: 14px;
+}
+
+.btn-red {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-red:hover {
+    background-color: var(--primary-dark);
+}
+
+.btn-gray {
+    background-color: var(--gray-light);
+    color: var(--gray-dark);
+}
+
+.btn-gray:hover {
+    background-color: #d6d8db;
+}
+
+.search-filter {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.search-input {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+    width: 250px;
+    transition: var(--transition);
+}
+
+.search-input:focus {
+    border-color: var(--primary-color);
+}
+
+.search-btns {
+    padding: 8px 15px;
+    background-color: var(--black);
+    color: var(--white);
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.search-btns:hover {
+    background-color: #444;
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.client-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.client-table th {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.client-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--gray-dark);
+}
+
+.client-table tr:hover td {
+    background-color: #f9f9f9;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-red {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-view, .btn-Edit, .btn-delete {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+    color: var(--white);
+    box-shadow: 0 4px 10px rgba(228, 240, 67, 0.3);
+    transition: all 0.3s ease;
+}
+
+
+.btn-view {
+    background: linear-gradient(to right, #43e4f0, #0b6fcd);
+}
+
+.btn-view:hover {
+    background: linear-gradient(to right, #43e4f0, #0b6fcd);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(67, 234, 240, 0.3);
+}
+
+.btn-Edit {
+    background: linear-gradient(to right, #f0ed43, #cd900b);
+}
+
+.btn-Edit:hover {
+    background: linear-gradient(to right, #f0ed43, #cd900b);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(228, 240, 67, 0.3);
+}
+
+.btn-delete {
+    background: linear-gradient(to right, #cf5858, #cd220b);
+}
+
+.btn-delete:hover {
+    background: linear-gradient(to right, #cf5858, #cd0b0b);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(156, 43, 43, 0.3);
+}
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-pagination {
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-color: var(--white);
+    border: 1px solid #ddd;
+    transition: var(--transition);
+}
+
+.btn-pagination:hover {
+    background-color: #f1f1f1;
+}
+
+.page-number {
+    font-weight: 500;
+}
+
+.table-info {
+    font-size: 13px;
+    color: var(--gray);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .search-filter {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    .search-input {
+        width: 100%;
+    }
+    
+    .table-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    
+    .table-footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}
